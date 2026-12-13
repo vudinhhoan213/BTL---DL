@@ -3,23 +3,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>RealWaste · Nhận diện rác qua ảnh</title>
+  <title>RealWaste | Phân loại rác bằng hình ảnh</title>
   <link rel="stylesheet" href="/styles.css">
-  <style>[hidden]{display:none!important}</style>
 </head>
 <body>
-  <main class="shell">
-    <header class="topbar"><div class="brand"><span class="brand-mark">R</span><span>REALWASTE <small>IMAGE CLASSIFIER</small></span></div><span class="local-pill">Chạy cục bộ</span></header>
-    <section class="intro"><p class="eyebrow">MÔ HÌNH HỌC SÂU · 9 LOẠI RÁC</p><h1>Nhận diện rác<br><em>từ một bức ảnh.</em></h1><p class="subhead">Tải ảnh lên để xem dự đoán của MobileNetV2 đã fine-tune trên bộ dữ liệu RealWaste.</p></section>
-    <section class="workspace" aria-label="Phân loại ảnh">
-      <div class="upload-panel">
-        <label id="dropzone" class="dropzone" for="imageInput"><input id="imageInput" type="file" accept="image/*" hidden><div id="emptyState" class="empty-state"><div class="upload-icon">＋</div><strong>Thả ảnh vào đây</strong><span>hoặc nhấn để chọn từ máy tính</span><small>JPG, PNG, WEBP · tối đa 10 MB</small></div><img id="preview" alt="Ảnh đã chọn" hidden></label>
-        <div class="upload-actions"><span id="fileName">Chưa chọn ảnh</span><button id="predictButton" type="button" disabled>Phân loại ảnh</button></div>
-      </div>
-      <div class="result-panel"><p class="panel-label">KẾT QUẢ DỰ ĐOÁN</p><div id="resultPlaceholder" class="result-placeholder"><span class="placeholder-ring"></span><strong>Chưa có kết quả</strong><p>Chọn ảnh rồi nhấn “Phân loại ảnh” để bắt đầu.</p></div><div id="result" hidden><p class="result-kicker">Mô hình nhận diện</p><h2 id="topLabel"></h2><div class="confidence"><span>Độ tin cậy dự đoán</span><strong id="topScore"></strong></div><div class="bar"><span id="topBar"></span></div><p class="other-title">Các khả năng khác</p><div id="otherResults"></div></div><p id="error" class="error" role="alert" hidden></p></div>
-    </section>
-    <footer><span id="modelInfo">MobileNetV2 · 9 lớp RealWaste</span><span>Độ tin cậy là xác suất mô hình, không phải mức chắc chắn tuyệt đối.</span></footer>
-  </main>
+  <div class="shell">
+    <header class="topbar"><div class="brand"><span class="brand-mark">✳</span><span>REALWASTE<small>IMAGE CLASSIFIER</small></span></div><span class="local-pill">● &nbsp;Ứng dụng cục bộ</span></header>
+    <main>
+      <section class="intro"><div><p class="eyebrow">PHÂN LOẠI RÁC THÔNG MINH</p><h1>Một bức ảnh.<br><em>Một cách phân loại rõ ràng.</em></h1><p class="subhead">Tải ảnh vật liệu hoặc rác thải lên để xem dự đoán từ mô hình MobileNetV2 được huấn luyện trên bộ dữ liệu RealWaste.</p><div class="tags"><span>9 loại rác</span><span>Dự đoán tức thì</span><span>Chạy trên máy của bạn</span></div></div><div class="hero-art" aria-hidden="true"><span>✳</span><b>PAPER</b><b>PLASTIC</b><b>GLASS</b></div></section>
+      <div class="section-heading"><div><p class="eyebrow">BẮT ĐẦU TẠI ĐÂY</p><h2>Phân loại ảnh của bạn</h2></div><span>01 / TẢI ẢNH LÊN</span></div>
+      <section class="workspace" aria-label="Phân loại ảnh">
+        <div class="card"><div class="card-heading"><span class="card-icon">↑</span><div><h3>Chọn hình ảnh</h3><p>Ảnh rõ nét sẽ giúp kết quả dễ đánh giá hơn.</p></div></div><label id="dropzone" class="dropzone" for="imageInput"><input id="imageInput" type="file" accept="image/*" hidden><div id="emptyState" class="empty-state"><span class="upload-icon">＋</span><strong>Kéo thả ảnh vào đây</strong><span>hoặc <u>nhấn để chọn ảnh</u> từ máy tính</span><small>JPG, PNG, WEBP · Tối đa 10 MB</small></div><img id="preview" alt="Ảnh đã chọn để phân loại" hidden></label><div class="upload-actions"><span id="fileName">Chưa chọn ảnh</span><button id="predictButton" type="button" disabled>Phân loại ảnh ↗</button></div></div>
+        <div class="card"><div class="card-heading"><span class="card-icon result-icon">✦</span><div><h3>Kết quả dự đoán</h3><p>Mô hình sẽ hiển thị loại rác phù hợp nhất.</p></div></div><div id="resultPlaceholder" class="result-placeholder"><span class="placeholder-graphic">✳</span><strong>Đang chờ hình ảnh</strong><p>Chọn ảnh ở khung bên trái, sau đó nhấn “Phân loại ảnh” để xem kết quả.</p></div><div id="result" class="result-content" hidden><p class="result-kicker">DỰ ĐOÁN PHÙ HỢP NHẤT</p><h4 id="topLabel"></h4><div class="confidence"><span>Độ tin cậy của mô hình</span><strong id="topScore"></strong></div><div class="bar"><span id="topBar"></span></div><p class="other-title">Các khả năng tiếp theo</p><div id="otherResults"></div></div><p id="error" class="error" role="alert" hidden></p></div>
+      </section>
+      <p class="helper-note">ⓘ &nbsp;Kết quả là dự đoán của mô hình; hãy kiểm tra lại theo quy định phân loại rác tại địa phương.</p>
+    </main>
+    <footer><span id="modelInfo">MobileNetV2 · 9 lớp RealWaste</span><span>RealWaste Image Classifier</span></footer>
+  </div>
   <script src="/app.js"></script>
 </body>
 </html>
