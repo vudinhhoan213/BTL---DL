@@ -1,0 +1,28 @@
+{
+  "dataset": "RealWaste",
+  "classes": [
+    "Cardboard",
+    "Food Organics",
+    "Glass",
+    "Metal",
+    "Miscellaneous Trash",
+    "Paper",
+    "Plastic",
+    "Textile Trash",
+    "Vegetation"
+  ],
+  "model_names": [
+    "cnn",
+    "resnet18",
+    "mobilenet_v2"
+  ],
+  "seed": 42,
+  "image_size": 224,
+  "batch_size": 32,
+  "num_epochs": 10,
+  "learning_rate": 0.001,
+  "finetune_learning_rate": 0.0001,
+  "use_pretrained": true,
+  "freeze_backbone": true,
+  "manifest_sha256": "255c7af122a9a6ee3821ec36e2073c9135619a4ca55cc87aa400090e527a263c"
+}

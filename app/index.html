@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RealWaste · Nhận diện rác qua ảnh</title>
+  <link rel="stylesheet" href="/styles.css">
+  <style>[hidden]{display:none!important}</style>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar"><div class="brand"><span class="brand-mark">R</span><span>REALWASTE <small>IMAGE CLASSIFIER</small></span></div><span class="local-pill">Chạy cục bộ</span></header>
+    <section class="intro"><p class="eyebrow">MÔ HÌNH HỌC SÂU · 9 LOẠI RÁC</p><h1>Nhận diện rác<br><em>từ một bức ảnh.</em></h1><p class="subhead">Tải ảnh lên để xem dự đoán của MobileNetV2 đã fine-tune trên bộ dữ liệu RealWaste.</p></section>
+    <section class="workspace" aria-label="Phân loại ảnh">
+      <div class="upload-panel">
+        <label id="dropzone" class="dropzone" for="imageInput"><input id="imageInput" type="file" accept="image/*" hidden><div id="emptyState" class="empty-state"><div class="upload-icon">＋</div><strong>Thả ảnh vào đây</strong><span>hoặc nhấn để chọn từ máy tính</span><small>JPG, PNG, WEBP · tối đa 10 MB</small></div><img id="preview" alt="Ảnh đã chọn" hidden></label>
+        <div class="upload-actions"><span id="fileName">Chưa chọn ảnh</span><button id="predictButton" type="button" disabled>Phân loại ảnh</button></div>
+      </div>
+      <div class="result-panel"><p class="panel-label">KẾT QUẢ DỰ ĐOÁN</p><div id="resultPlaceholder" class="result-placeholder"><span class="placeholder-ring"></span><strong>Chưa có kết quả</strong><p>Chọn ảnh rồi nhấn “Phân loại ảnh” để bắt đầu.</p></div><div id="result" hidden><p class="result-kicker">Mô hình nhận diện</p><h2 id="topLabel"></h2><div class="confidence"><span>Độ tin cậy dự đoán</span><strong id="topScore"></strong></div><div class="bar"><span id="topBar"></span></div><p class="other-title">Các khả năng khác</p><div id="otherResults"></div></div><p id="error" class="error" role="alert" hidden></p></div>
+    </section>
+    <footer><span id="modelInfo">MobileNetV2 · 9 lớp RealWaste</span><span>Độ tin cậy là xác suất mô hình, không phải mức chắc chắn tuyệt đối.</span></footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

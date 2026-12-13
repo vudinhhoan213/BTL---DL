@@ -1,0 +1,30 @@
+{
+  "model_name": "mobilenet_v2",
+  "classes": [
+    "Cardboard",
+    "Food Organics",
+    "Glass",
+    "Metal",
+    "Miscellaneous Trash",
+    "Paper",
+    "Plastic",
+    "Textile Trash",
+    "Vegetation"
+  ],
+  "image_size": 224,
+  "resize_shorter_side": 256,
+  "imagenet_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "imagenet_std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "selection_metric": "validation_macro_f1",
+  "validation_macro_f1": 0.8503357133473515,
+  "source_checkpoint": "artifacts/realwaste_finetune/20261130_133434_993392/mobilenet_v2_finetuned_best.pt",
+  "model_sha256": "3394f703f3266398b5da339e10518759b24480df731ae8c1be375ffcf80b8e0a"
+}

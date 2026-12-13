@@ -1,0 +1,706 @@
+path,true_label,predicted_label,confidence
+Cardboard\Cardboard_109.jpg,Cardboard,Cardboard,0.45079126954078674
+Cardboard\Cardboard_11.jpg,Cardboard,Cardboard,0.4270056486129761
+Cardboard\Cardboard_110.jpg,Cardboard,Food Organics,0.5587626695632935
+Cardboard\Cardboard_119.jpg,Cardboard,Food Organics,0.8014909625053406
+Cardboard\Cardboard_13.jpg,Cardboard,Cardboard,0.7166778445243835
+Cardboard\Cardboard_144.jpg,Cardboard,Food Organics,0.667998194694519
+Cardboard\Cardboard_15.jpg,Cardboard,Cardboard,0.5797926187515259
+Cardboard\Cardboard_155.jpg,Cardboard,Food Organics,0.44544273614883423
+Cardboard\Cardboard_167.jpg,Cardboard,Plastic,0.3978869616985321
+Cardboard\Cardboard_169.jpg,Cardboard,Food Organics,0.3131263256072998
+Cardboard\Cardboard_170.jpg,Cardboard,Cardboard,0.21656708419322968
+Cardboard\Cardboard_171.jpg,Cardboard,Cardboard,0.3572526276111603
+Cardboard\Cardboard_18.jpg,Cardboard,Cardboard,0.7666440606117249
+Cardboard\Cardboard_194.jpg,Cardboard,Cardboard,0.39036306738853455
+Cardboard\Cardboard_195.jpg,Cardboard,Cardboard,0.5785606503486633
+Cardboard\Cardboard_197.jpg,Cardboard,Cardboard,0.9569223523139954
+Cardboard\Cardboard_224.jpg,Cardboard,Paper,0.32780250906944275
+Cardboard\Cardboard_225.jpg,Cardboard,Cardboard,0.779509425163269
+Cardboard\Cardboard_228.jpg,Cardboard,Cardboard,0.863265335559845
+Cardboard\Cardboard_23.jpg,Cardboard,Cardboard,0.5470779538154602
+Cardboard\Cardboard_237.jpg,Cardboard,Cardboard,0.5003796815872192
+Cardboard\Cardboard_238.jpg,Cardboard,Cardboard,0.9047636985778809
+Cardboard\Cardboard_241.jpg,Cardboard,Cardboard,0.7658336162567139
+Cardboard\Cardboard_248.jpg,Cardboard,Glass,0.7280585169792175
+Cardboard\Cardboard_251.jpg,Cardboard,Cardboard,0.9726005792617798
+Cardboard\Cardboard_257.jpg,Cardboard,Glass,0.7161975502967834
+Cardboard\Cardboard_26.jpg,Cardboard,Cardboard,0.3552396595478058
+Cardboard\Cardboard_268.jpg,Cardboard,Glass,0.5830274224281311
+Cardboard\Cardboard_274.jpg,Cardboard,Cardboard,0.3744167685508728
+Cardboard\Cardboard_276.jpg,Cardboard,Cardboard,0.9321140646934509
+Cardboard\Cardboard_292.jpg,Cardboard,Cardboard,0.7074112296104431
+Cardboard\Cardboard_297.jpg,Cardboard,Cardboard,0.8166455030441284
+Cardboard\Cardboard_303.jpg,Cardboard,Cardboard,0.4292812943458557
+Cardboard\Cardboard_321.jpg,Cardboard,Cardboard,0.7515374422073364
+Cardboard\Cardboard_345.jpg,Cardboard,Cardboard,0.7381294369697571
+Cardboard\Cardboard_35.jpg,Cardboard,Cardboard,0.7106205224990845
+Cardboard\Cardboard_351.jpg,Cardboard,Cardboard,0.9542294144630432
+Cardboard\Cardboard_359.jpg,Cardboard,Cardboard,0.798835039138794
+Cardboard\Cardboard_36.jpg,Cardboard,Textile Trash,0.3146156668663025
+Cardboard\Cardboard_366.jpg,Cardboard,Cardboard,0.8287903070449829
+Cardboard\Cardboard_369.jpg,Cardboard,Cardboard,0.7372527122497559
+Cardboard\Cardboard_371.jpg,Cardboard,Cardboard,0.8625071048736572
+Cardboard\Cardboard_378.jpg,Cardboard,Cardboard,0.7117927670478821
+Cardboard\Cardboard_388.jpg,Cardboard,Paper,0.5496344566345215
+Cardboard\Cardboard_39.jpg,Cardboard,Cardboard,0.635994017124176
+Cardboard\Cardboard_393.jpg,Cardboard,Cardboard,0.9098242521286011
+Cardboard\Cardboard_42.jpg,Cardboard,Cardboard,0.8973381519317627
+Cardboard\Cardboard_421.jpg,Cardboard,Cardboard,0.6538353562355042
+Cardboard\Cardboard_423.jpg,Cardboard,Cardboard,0.27110448479652405
+Cardboard\Cardboard_426.jpg,Cardboard,Cardboard,0.6728314161300659
+Cardboard\Cardboard_431.jpg,Cardboard,Paper,0.6433736681938171
+Cardboard\Cardboard_44.jpg,Cardboard,Cardboard,0.7039316296577454
+Cardboard\Cardboard_440.jpg,Cardboard,Cardboard,0.9416798949241638
+Cardboard\Cardboard_448.jpg,Cardboard,Cardboard,0.921170711517334
+Cardboard\Cardboard_449.jpg,Cardboard,Glass,0.551560640335083
+Cardboard\Cardboard_458.jpg,Cardboard,Cardboard,0.5913276076316833
+Cardboard\Cardboard_49.jpg,Cardboard,Cardboard,0.8857107162475586
+Cardboard\Cardboard_52.jpg,Cardboard,Cardboard,0.9120029807090759
+Cardboard\Cardboard_57.jpg,Cardboard,Cardboard,0.887441873550415
+Cardboard\Cardboard_63.jpg,Cardboard,Cardboard,0.7230650782585144
+Cardboard\Cardboard_70.jpg,Cardboard,Plastic,0.26288655400276184
+Cardboard\Cardboard_73.jpg,Cardboard,Food Organics,0.7251085638999939
+Cardboard\Cardboard_74.jpg,Cardboard,Food Organics,0.8130842447280884
+Cardboard\Cardboard_78.jpg,Cardboard,Glass,0.26477983593940735
+Cardboard\Cardboard_81.jpg,Cardboard,Food Organics,0.25090551376342773
+Cardboard\Cardboard_86.jpg,Cardboard,Food Organics,0.30395087599754333
+Cardboard\Cardboard_87.jpg,Cardboard,Food Organics,0.7780860662460327
+Cardboard\Cardboard_90.jpg,Cardboard,Cardboard,0.9917814135551453
+Cardboard\Cardboard_99.jpg,Cardboard,Food Organics,0.6926847100257874
+Food Organics\Food Organics_106.jpg,Food Organics,Food Organics,0.5464916229248047
+Food Organics\Food Organics_11.jpg,Food Organics,Food Organics,0.8102125525474548
+Food Organics\Food Organics_113.jpg,Food Organics,Food Organics,0.5708545446395874
+Food Organics\Food Organics_115.jpg,Food Organics,Food Organics,0.43065759539604187
+Food Organics\Food Organics_117.jpg,Food Organics,Food Organics,0.42661815881729126
+Food Organics\Food Organics_124.jpg,Food Organics,Food Organics,0.9116448760032654
+Food Organics\Food Organics_130.jpg,Food Organics,Plastic,0.3869926631450653
+Food Organics\Food Organics_132.jpg,Food Organics,Food Organics,0.39032986760139465
+Food Organics\Food Organics_149.jpg,Food Organics,Food Organics,0.9177675247192383
+Food Organics\Food Organics_150.jpg,Food Organics,Food Organics,0.42738035321235657
+Food Organics\Food Organics_154.jpg,Food Organics,Food Organics,0.8499429225921631
+Food Organics\Food Organics_161.jpg,Food Organics,Food Organics,0.8027553558349609
+Food Organics\Food Organics_17.jpg,Food Organics,Food Organics,0.7024340033531189
+Food Organics\Food Organics_180.jpg,Food Organics,Food Organics,0.7332406640052795
+Food Organics\Food Organics_184.jpg,Food Organics,Food Organics,0.8742349743843079
+Food Organics\Food Organics_185.jpg,Food Organics,Food Organics,0.9472924470901489
+Food Organics\Food Organics_192.jpg,Food Organics,Food Organics,0.8898627758026123
+Food Organics\Food Organics_197.jpg,Food Organics,Food Organics,0.8710211515426636
+Food Organics\Food Organics_198.jpg,Food Organics,Food Organics,0.8153696060180664
+Food Organics\Food Organics_208.jpg,Food Organics,Food Organics,0.8973181843757629
+Food Organics\Food Organics_213.jpg,Food Organics,Food Organics,0.37683045864105225
+Food Organics\Food Organics_226.jpg,Food Organics,Food Organics,0.8475186824798584
+Food Organics\Food Organics_227.jpg,Food Organics,Food Organics,0.9176304936408997
+Food Organics\Food Organics_228.jpg,Food Organics,Food Organics,0.3746648132801056
+Food Organics\Food Organics_232.jpg,Food Organics,Food Organics,0.7872492671012878
+Food Organics\Food Organics_239.jpg,Food Organics,Food Organics,0.8315832018852234
+Food Organics\Food Organics_242.jpg,Food Organics,Food Organics,0.8000139594078064
+Food Organics\Food Organics_249.jpg,Food Organics,Food Organics,0.9023704528808594
+Food Organics\Food Organics_251.jpg,Food Organics,Food Organics,0.8999696373939514
+Food Organics\Food Organics_252.jpg,Food Organics,Food Organics,0.8468921184539795
+Food Organics\Food Organics_255.jpg,Food Organics,Food Organics,0.7140169143676758
+Food Organics\Food Organics_256.jpg,Food Organics,Food Organics,0.8399329781532288
+Food Organics\Food Organics_283.jpg,Food Organics,Food Organics,0.8065803050994873
+Food Organics\Food Organics_289.jpg,Food Organics,Food Organics,0.7784401178359985
+Food Organics\Food Organics_297.jpg,Food Organics,Food Organics,0.5948662757873535
+Food Organics\Food Organics_30.jpg,Food Organics,Plastic,0.32481133937835693
+Food Organics\Food Organics_309.jpg,Food Organics,Food Organics,0.8979437947273254
+Food Organics\Food Organics_31.jpg,Food Organics,Plastic,0.3004243075847626
+Food Organics\Food Organics_313.jpg,Food Organics,Food Organics,0.7787403464317322
+Food Organics\Food Organics_315.jpg,Food Organics,Food Organics,0.7733119130134583
+Food Organics\Food Organics_323.jpg,Food Organics,Food Organics,0.5701245665550232
+Food Organics\Food Organics_329.jpg,Food Organics,Food Organics,0.9442638754844666
+Food Organics\Food Organics_336.jpg,Food Organics,Food Organics,0.4873411953449249
+Food Organics\Food Organics_337.jpg,Food Organics,Vegetation,0.49551254510879517
+Food Organics\Food Organics_344.jpg,Food Organics,Food Organics,0.8793056011199951
+Food Organics\Food Organics_365.jpg,Food Organics,Vegetation,0.5144447684288025
+Food Organics\Food Organics_367.jpg,Food Organics,Food Organics,0.712996244430542
+Food Organics\Food Organics_381.jpg,Food Organics,Food Organics,0.8316140174865723
+Food Organics\Food Organics_382.jpg,Food Organics,Food Organics,0.8272169232368469
+Food Organics\Food Organics_384.jpg,Food Organics,Food Organics,0.9713680148124695
+Food Organics\Food Organics_386.jpg,Food Organics,Food Organics,0.9560371041297913
+Food Organics\Food Organics_396.jpg,Food Organics,Food Organics,0.8035407066345215
+Food Organics\Food Organics_397.jpg,Food Organics,Food Organics,0.805544376373291
+Food Organics\Food Organics_403.jpg,Food Organics,Food Organics,0.7686278223991394
+Food Organics\Food Organics_49.jpg,Food Organics,Food Organics,0.5365291237831116
+Food Organics\Food Organics_51.jpg,Food Organics,Food Organics,0.5484060645103455
+Food Organics\Food Organics_53.jpg,Food Organics,Food Organics,0.5388205051422119
+Food Organics\Food Organics_64.jpg,Food Organics,Food Organics,0.4263099730014801
+Food Organics\Food Organics_70.jpg,Food Organics,Food Organics,0.6323729753494263
+Food Organics\Food Organics_83.jpg,Food Organics,Food Organics,0.6630282998085022
+Food Organics\Food Organics_88.jpg,Food Organics,Food Organics,0.8558285236358643
+Glass\Glass_114.jpg,Glass,Glass,0.5161483883857727
+Glass\Glass_118.jpg,Glass,Glass,0.6870514154434204
+Glass\Glass_131.jpg,Glass,Glass,0.2949156165122986
+Glass\Glass_132.jpg,Glass,Glass,0.2816402316093445
+Glass\Glass_135.jpg,Glass,Paper,0.39031466841697693
+Glass\Glass_144.jpg,Glass,Glass,0.6505621075630188
+Glass\Glass_17.jpg,Glass,Food Organics,0.3387795388698578
+Glass\Glass_170.jpg,Glass,Glass,0.6614266633987427
+Glass\Glass_177.jpg,Glass,Glass,0.5820956826210022
+Glass\Glass_182.jpg,Glass,Glass,0.7876099348068237
+Glass\Glass_183.jpg,Glass,Cardboard,0.3822284936904907
+Glass\Glass_193.jpg,Glass,Glass,0.7405347228050232
+Glass\Glass_203.jpg,Glass,Glass,0.5230607390403748
+Glass\Glass_204.jpg,Glass,Glass,0.45540037751197815
+Glass\Glass_205.jpg,Glass,Glass,0.36059820652008057
+Glass\Glass_206.jpg,Glass,Glass,0.463029682636261
+Glass\Glass_208.jpg,Glass,Glass,0.48014017939567566
+Glass\Glass_211.jpg,Glass,Glass,0.5561526417732239
+Glass\Glass_22.jpg,Glass,Food Organics,0.5916914343833923
+Glass\Glass_220.jpg,Glass,Glass,0.47799181938171387
+Glass\Glass_226.jpg,Glass,Glass,0.6939221024513245
+Glass\Glass_236.jpg,Glass,Glass,0.7560705542564392
+Glass\Glass_241.jpg,Glass,Glass,0.5243176817893982
+Glass\Glass_245.jpg,Glass,Glass,0.5144469738006592
+Glass\Glass_246.jpg,Glass,Glass,0.2597163915634155
+Glass\Glass_268.jpg,Glass,Vegetation,0.2877230644226074
+Glass\Glass_270.jpg,Glass,Glass,0.702987551689148
+Glass\Glass_275.jpg,Glass,Glass,0.5865270495414734
+Glass\Glass_28.jpg,Glass,Food Organics,0.4356064796447754
+Glass\Glass_280.jpg,Glass,Glass,0.3975761830806732
+Glass\Glass_293.jpg,Glass,Glass,0.742944061756134
+Glass\Glass_312.jpg,Glass,Vegetation,0.24995286762714386
+Glass\Glass_315.jpg,Glass,Cardboard,0.41005173325538635
+Glass\Glass_32.jpg,Glass,Food Organics,0.38591405749320984
+Glass\Glass_323.jpg,Glass,Vegetation,0.292755126953125
+Glass\Glass_33.jpg,Glass,Glass,0.3710806965827942
+Glass\Glass_330.jpg,Glass,Glass,0.4734146296977997
+Glass\Glass_338.jpg,Glass,Cardboard,0.4354536533355713
+Glass\Glass_346.jpg,Glass,Glass,0.7971125841140747
+Glass\Glass_35.jpg,Glass,Food Organics,0.30453625321388245
+Glass\Glass_358.jpg,Glass,Glass,0.6472397446632385
+Glass\Glass_362.jpg,Glass,Glass,0.7085261344909668
+Glass\Glass_373.jpg,Glass,Paper,0.5783872008323669
+Glass\Glass_384.jpg,Glass,Textile Trash,0.30038610100746155
+Glass\Glass_388.jpg,Glass,Glass,0.2933458983898163
+Glass\Glass_411.jpg,Glass,Cardboard,0.9280484914779663
+Glass\Glass_416.jpg,Glass,Plastic,0.24378478527069092
+Glass\Glass_420.jpg,Glass,Food Organics,0.35131049156188965
+Glass\Glass_44.jpg,Glass,Plastic,0.4024728834629059
+Glass\Glass_48.jpg,Glass,Glass,0.6988229155540466
+Glass\Glass_50.jpg,Glass,Food Organics,0.5305574536323547
+Glass\Glass_53.jpg,Glass,Food Organics,0.6672428250312805
+Glass\Glass_59.jpg,Glass,Food Organics,0.3511210083961487
+Glass\Glass_61.jpg,Glass,Plastic,0.3446737229824066
+Glass\Glass_62.jpg,Glass,Glass,0.3461233973503113
+Glass\Glass_70.jpg,Glass,Glass,0.7724490165710449
+Glass\Glass_74.jpg,Glass,Glass,0.6346232295036316
+Glass\Glass_79.jpg,Glass,Glass,0.422730952501297
+Glass\Glass_87.jpg,Glass,Vegetation,0.23774001002311707
+Glass\Glass_91.jpg,Glass,Glass,0.229265496134758
+Glass\Glass_92.jpg,Glass,Miscellaneous Trash,0.2627559304237366
+Glass\Glass_95.jpg,Glass,Cardboard,0.424498051404953
+Glass\Glass_98.jpg,Glass,Glass,0.6671440005302429
+Metal\Metal_104.jpg,Metal,Food Organics,0.39347878098487854
+Metal\Metal_105.jpg,Metal,Textile Trash,0.25684183835983276
+Metal\Metal_109.jpg,Metal,Food Organics,0.16306041181087494
+Metal\Metal_120.jpg,Metal,Textile Trash,0.35622647404670715
+Metal\Metal_139.jpg,Metal,Miscellaneous Trash,0.22896742820739746
+Metal\Metal_145.jpg,Metal,Metal,0.6487852931022644
+Metal\Metal_146.jpg,Metal,Textile Trash,0.2752786874771118
+Metal\Metal_157.jpg,Metal,Metal,0.23316867649555206
+Metal\Metal_161.jpg,Metal,Vegetation,0.3385767340660095
+Metal\Metal_174.jpg,Metal,Metal,0.31960657238960266
+Metal\Metal_176.jpg,Metal,Metal,0.6590408682823181
+Metal\Metal_181.jpg,Metal,Paper,0.4928162693977356
+Metal\Metal_182.jpg,Metal,Miscellaneous Trash,0.4433004856109619
+Metal\Metal_207.jpg,Metal,Miscellaneous Trash,0.3058552145957947
+Metal\Metal_218.jpg,Metal,Plastic,0.3328997790813446
+Metal\Metal_223.jpg,Metal,Miscellaneous Trash,0.3183623254299164
+Metal\Metal_227.jpg,Metal,Plastic,0.33320021629333496
+Metal\Metal_239.jpg,Metal,Plastic,0.4354532063007355
+Metal\Metal_247.jpg,Metal,Miscellaneous Trash,0.39466574788093567
+Metal\Metal_25.jpg,Metal,Miscellaneous Trash,0.2966892421245575
+Metal\Metal_253.jpg,Metal,Plastic,0.3198120594024658
+Metal\Metal_256.jpg,Metal,Plastic,0.38073524832725525
+Metal\Metal_259.jpg,Metal,Plastic,0.3321308195590973
+Metal\Metal_26.jpg,Metal,Miscellaneous Trash,0.32430917024612427
+Metal\Metal_27.jpg,Metal,Food Organics,0.2657414972782135
+Metal\Metal_270.jpg,Metal,Miscellaneous Trash,0.3424890637397766
+Metal\Metal_277.jpg,Metal,Glass,0.20375534892082214
+Metal\Metal_289.jpg,Metal,Food Organics,0.6319531798362732
+Metal\Metal_297.jpg,Metal,Plastic,0.40421798825263977
+Metal\Metal_3.jpg,Metal,Textile Trash,0.37046924233436584
+Metal\Metal_308.jpg,Metal,Food Organics,0.45773059129714966
+Metal\Metal_32.jpg,Metal,Food Organics,0.5576202273368835
+Metal\Metal_332.jpg,Metal,Metal,0.44904375076293945
+Metal\Metal_339.jpg,Metal,Metal,0.49234965443611145
+Metal\Metal_340.jpg,Metal,Glass,0.3240378797054291
+Metal\Metal_342.jpg,Metal,Textile Trash,0.361885130405426
+Metal\Metal_345.jpg,Metal,Plastic,0.45161670446395874
+Metal\Metal_346.jpg,Metal,Textile Trash,0.4203476905822754
+Metal\Metal_348.jpg,Metal,Paper,0.39765414595603943
+Metal\Metal_349.jpg,Metal,Metal,0.4113747775554657
+Metal\Metal_355.jpg,Metal,Metal,0.7483741641044617
+Metal\Metal_359.jpg,Metal,Metal,0.7201563715934753
+Metal\Metal_36.jpg,Metal,Glass,0.332614928483963
+Metal\Metal_360.jpg,Metal,Metal,0.6048926115036011
+Metal\Metal_363.jpg,Metal,Metal,0.5443432927131653
+Metal\Metal_373.jpg,Metal,Metal,0.5433411598205566
+Metal\Metal_400.jpg,Metal,Metal,0.49317923188209534
+Metal\Metal_406.jpg,Metal,Paper,0.4174199402332306
+Metal\Metal_409.jpg,Metal,Plastic,0.4630909860134125
+Metal\Metal_410.jpg,Metal,Plastic,0.5831840634346008
+Metal\Metal_418.jpg,Metal,Metal,0.44126349687576294
+Metal\Metal_42.jpg,Metal,Textile Trash,0.31991884112358093
+Metal\Metal_429.jpg,Metal,Metal,0.5035455226898193
+Metal\Metal_437.jpg,Metal,Metal,0.5305415987968445
+Metal\Metal_451.jpg,Metal,Metal,0.4813220500946045
+Metal\Metal_468.jpg,Metal,Textile Trash,0.27761194109916687
+Metal\Metal_472.jpg,Metal,Textile Trash,0.606467068195343
+Metal\Metal_475.jpg,Metal,Textile Trash,0.3715224862098694
+Metal\Metal_48.jpg,Metal,Miscellaneous Trash,0.2430461049079895
+Metal\Metal_496.jpg,Metal,Metal,0.26493996381759644
+Metal\Metal_497.jpg,Metal,Miscellaneous Trash,0.3427623510360718
+Metal\Metal_505.jpg,Metal,Metal,0.34505850076675415
+Metal\Metal_522.jpg,Metal,Metal,0.39265280961990356
+Metal\Metal_54.jpg,Metal,Miscellaneous Trash,0.364600270986557
+Metal\Metal_540.jpg,Metal,Metal,0.5868220925331116
+Metal\Metal_541.jpg,Metal,Miscellaneous Trash,0.2846940755844116
+Metal\Metal_546.jpg,Metal,Plastic,0.3672628700733185
+Metal\Metal_548.jpg,Metal,Miscellaneous Trash,0.3161405026912689
+Metal\Metal_549.jpg,Metal,Plastic,0.3414236307144165
+Metal\Metal_556.jpg,Metal,Metal,0.404672235250473
+Metal\Metal_56.jpg,Metal,Food Organics,0.3519015312194824
+Metal\Metal_565.jpg,Metal,Miscellaneous Trash,0.3471962809562683
+Metal\Metal_568.jpg,Metal,Metal,0.4234951138496399
+Metal\Metal_572.jpg,Metal,Miscellaneous Trash,0.39818093180656433
+Metal\Metal_574.jpg,Metal,Plastic,0.3180835247039795
+Metal\Metal_58.jpg,Metal,Miscellaneous Trash,0.2609778344631195
+Metal\Metal_582.jpg,Metal,Paper,0.3527441918849945
+Metal\Metal_588.jpg,Metal,Plastic,0.34331318736076355
+Metal\Metal_609.jpg,Metal,Metal,0.23849621415138245
+Metal\Metal_610.jpg,Metal,Metal,0.5603467226028442
+Metal\Metal_621.jpg,Metal,Metal,0.49313390254974365
+Metal\Metal_622.jpg,Metal,Metal,0.40343645215034485
+Metal\Metal_625.jpg,Metal,Metal,0.47071197628974915
+Metal\Metal_64.jpg,Metal,Food Organics,0.40729817748069763
+Metal\Metal_643.jpg,Metal,Textile Trash,0.3059961795806885
+Metal\Metal_645.jpg,Metal,Textile Trash,0.46439725160598755
+Metal\Metal_660.jpg,Metal,Miscellaneous Trash,0.23516380786895752
+Metal\Metal_661.jpg,Metal,Miscellaneous Trash,0.25817224383354187
+Metal\Metal_662.jpg,Metal,Plastic,0.3144560754299164
+Metal\Metal_664.jpg,Metal,Miscellaneous Trash,0.317901611328125
+Metal\Metal_668.jpg,Metal,Textile Trash,0.3801197111606598
+Metal\Metal_670.jpg,Metal,Paper,0.4464389383792877
+Metal\Metal_677.jpg,Metal,Miscellaneous Trash,0.44464460015296936
+Metal\Metal_678.jpg,Metal,Miscellaneous Trash,0.4850684106349945
+Metal\Metal_68.jpg,Metal,Metal,0.4478178918361664
+Metal\Metal_681.jpg,Metal,Miscellaneous Trash,0.3528596758842468
+Metal\Metal_682.jpg,Metal,Miscellaneous Trash,0.4025081396102905
+Metal\Metal_688.jpg,Metal,Miscellaneous Trash,0.35091713070869446
+Metal\Metal_693.jpg,Metal,Metal,0.2936730980873108
+Metal\Metal_699.jpg,Metal,Metal,0.33851179480552673
+Metal\Metal_70.jpg,Metal,Textile Trash,0.4873688220977783
+Metal\Metal_710.jpg,Metal,Miscellaneous Trash,0.34776571393013
+Metal\Metal_711.jpg,Metal,Miscellaneous Trash,0.3098315894603729
+Metal\Metal_718.jpg,Metal,Miscellaneous Trash,0.39868536591529846
+Metal\Metal_719.jpg,Metal,Metal,0.4361036419868469
+Metal\Metal_736.jpg,Metal,Metal,0.46541982889175415
+Metal\Metal_737.jpg,Metal,Plastic,0.46350058913230896
+Metal\Metal_738.jpg,Metal,Miscellaneous Trash,0.545144259929657
+Metal\Metal_753.jpg,Metal,Miscellaneous Trash,0.502373218536377
+Metal\Metal_755.jpg,Metal,Plastic,0.36836716532707214
+Metal\Metal_757.jpg,Metal,Plastic,0.3860732913017273
+Metal\Metal_764.jpg,Metal,Textile Trash,0.3927016258239746
+Metal\Metal_767.jpg,Metal,Metal,0.42400750517845154
+Metal\Metal_784.jpg,Metal,Miscellaneous Trash,0.4241114854812622
+Metal\Metal_785.jpg,Metal,Miscellaneous Trash,0.6267604231834412
+Metal\Metal_8.jpg,Metal,Glass,0.25727182626724243
+Metal\Metal_83.jpg,Metal,Textile Trash,0.42630013823509216
+Metal\Metal_89.jpg,Metal,Food Organics,0.4115205705165863
+Miscellaneous Trash\Miscellaneous Trash_10.jpg,Miscellaneous Trash,Textile Trash,0.2557983994483948
+Miscellaneous Trash\Miscellaneous Trash_111.jpg,Miscellaneous Trash,Plastic,0.44525831937789917
+Miscellaneous Trash\Miscellaneous Trash_118.jpg,Miscellaneous Trash,Miscellaneous Trash,0.3244657814502716
+Miscellaneous Trash\Miscellaneous Trash_120.jpg,Miscellaneous Trash,Miscellaneous Trash,0.4269700050354004
+Miscellaneous Trash\Miscellaneous Trash_123.jpg,Miscellaneous Trash,Glass,0.2463851422071457
+Miscellaneous Trash\Miscellaneous Trash_129.jpg,Miscellaneous Trash,Plastic,0.32865792512893677
+Miscellaneous Trash\Miscellaneous Trash_13.jpg,Miscellaneous Trash,Textile Trash,0.38853535056114197
+Miscellaneous Trash\Miscellaneous Trash_156.jpg,Miscellaneous Trash,Miscellaneous Trash,0.3883376717567444
+Miscellaneous Trash\Miscellaneous Trash_160.jpg,Miscellaneous Trash,Miscellaneous Trash,0.3688524067401886
+Miscellaneous Trash\Miscellaneous Trash_164.jpg,Miscellaneous Trash,Miscellaneous Trash,0.7163280844688416
+Miscellaneous Trash\Miscellaneous Trash_168.jpg,Miscellaneous Trash,Textile Trash,0.3974834978580475
+Miscellaneous Trash\Miscellaneous Trash_170.jpg,Miscellaneous Trash,Plastic,0.3978366255760193
+Miscellaneous Trash\Miscellaneous Trash_183.jpg,Miscellaneous Trash,Textile Trash,0.3541400730609894
+Miscellaneous Trash\Miscellaneous Trash_189.jpg,Miscellaneous Trash,Textile Trash,0.39807936549186707
+Miscellaneous Trash\Miscellaneous Trash_19.jpg,Miscellaneous Trash,Textile Trash,0.3427475690841675
+Miscellaneous Trash\Miscellaneous Trash_192.jpg,Miscellaneous Trash,Plastic,0.31935012340545654
+Miscellaneous Trash\Miscellaneous Trash_194.jpg,Miscellaneous Trash,Textile Trash,0.5215604901313782
+Miscellaneous Trash\Miscellaneous Trash_197.jpg,Miscellaneous Trash,Plastic,0.33476829528808594
+Miscellaneous Trash\Miscellaneous Trash_199.jpg,Miscellaneous Trash,Miscellaneous Trash,0.33991649746894836
+Miscellaneous Trash\Miscellaneous Trash_210.jpg,Miscellaneous Trash,Textile Trash,0.26657170057296753
+Miscellaneous Trash\Miscellaneous Trash_216.jpg,Miscellaneous Trash,Miscellaneous Trash,0.7285420298576355
+Miscellaneous Trash\Miscellaneous Trash_222.jpg,Miscellaneous Trash,Miscellaneous Trash,0.3692774176597595
+Miscellaneous Trash\Miscellaneous Trash_23.jpg,Miscellaneous Trash,Textile Trash,0.4662299156188965
+Miscellaneous Trash\Miscellaneous Trash_232.jpg,Miscellaneous Trash,Miscellaneous Trash,0.456962913274765
+Miscellaneous Trash\Miscellaneous Trash_234.jpg,Miscellaneous Trash,Vegetation,0.9758315682411194
+Miscellaneous Trash\Miscellaneous Trash_239.jpg,Miscellaneous Trash,Miscellaneous Trash,0.34152400493621826
+Miscellaneous Trash\Miscellaneous Trash_24.jpg,Miscellaneous Trash,Miscellaneous Trash,0.3502507507801056
+Miscellaneous Trash\Miscellaneous Trash_241.jpg,Miscellaneous Trash,Plastic,0.3261282742023468
+Miscellaneous Trash\Miscellaneous Trash_243.jpg,Miscellaneous Trash,Miscellaneous Trash,0.32996001839637756
+Miscellaneous Trash\Miscellaneous Trash_255.jpg,Miscellaneous Trash,Vegetation,0.3663140833377838
+Miscellaneous Trash\Miscellaneous Trash_258.jpg,Miscellaneous Trash,Plastic,0.32103005051612854
+Miscellaneous Trash\Miscellaneous Trash_269.jpg,Miscellaneous Trash,Plastic,0.25306329131126404
+Miscellaneous Trash\Miscellaneous Trash_273.jpg,Miscellaneous Trash,Miscellaneous Trash,0.4353916049003601
+Miscellaneous Trash\Miscellaneous Trash_277.jpg,Miscellaneous Trash,Food Organics,0.5070026516914368
+Miscellaneous Trash\Miscellaneous Trash_28.jpg,Miscellaneous Trash,Textile Trash,0.3928608000278473
+Miscellaneous Trash\Miscellaneous Trash_293.jpg,Miscellaneous Trash,Food Organics,0.5615550875663757
+Miscellaneous Trash\Miscellaneous Trash_294.jpg,Miscellaneous Trash,Food Organics,0.3812785744667053
+Miscellaneous Trash\Miscellaneous Trash_305.jpg,Miscellaneous Trash,Food Organics,0.8356738090515137
+Miscellaneous Trash\Miscellaneous Trash_306.jpg,Miscellaneous Trash,Food Organics,0.8543370962142944
+Miscellaneous Trash\Miscellaneous Trash_310.jpg,Miscellaneous Trash,Cardboard,0.25112637877464294
+Miscellaneous Trash\Miscellaneous Trash_333.jpg,Miscellaneous Trash,Miscellaneous Trash,0.5476406216621399
+Miscellaneous Trash\Miscellaneous Trash_341.jpg,Miscellaneous Trash,Textile Trash,0.2518634498119354
+Miscellaneous Trash\Miscellaneous Trash_355.jpg,Miscellaneous Trash,Miscellaneous Trash,0.6952571868896484
+Miscellaneous Trash\Miscellaneous Trash_360.jpg,Miscellaneous Trash,Food Organics,0.7485917210578918
+Miscellaneous Trash\Miscellaneous Trash_362.jpg,Miscellaneous Trash,Miscellaneous Trash,0.7218753099441528
+Miscellaneous Trash\Miscellaneous Trash_367.jpg,Miscellaneous Trash,Cardboard,0.7895544171333313
+Miscellaneous Trash\Miscellaneous Trash_374.jpg,Miscellaneous Trash,Vegetation,0.27930358052253723
+Miscellaneous Trash\Miscellaneous Trash_379.jpg,Miscellaneous Trash,Textile Trash,0.3792278468608856
+Miscellaneous Trash\Miscellaneous Trash_386.jpg,Miscellaneous Trash,Vegetation,0.623631477355957
+Miscellaneous Trash\Miscellaneous Trash_389.jpg,Miscellaneous Trash,Vegetation,0.5454287528991699
+Miscellaneous Trash\Miscellaneous Trash_401.jpg,Miscellaneous Trash,Textile Trash,0.2738676071166992
+Miscellaneous Trash\Miscellaneous Trash_412.jpg,Miscellaneous Trash,Textile Trash,0.7750382423400879
+Miscellaneous Trash\Miscellaneous Trash_417.jpg,Miscellaneous Trash,Miscellaneous Trash,0.2789766192436218
+Miscellaneous Trash\Miscellaneous Trash_423.jpg,Miscellaneous Trash,Vegetation,0.8395258784294128
+Miscellaneous Trash\Miscellaneous Trash_437.jpg,Miscellaneous Trash,Plastic,0.47756239771842957
+Miscellaneous Trash\Miscellaneous Trash_439.jpg,Miscellaneous Trash,Plastic,0.39342546463012695
+Miscellaneous Trash\Miscellaneous Trash_44.jpg,Miscellaneous Trash,Glass,0.4733377993106842
+Miscellaneous Trash\Miscellaneous Trash_440.jpg,Miscellaneous Trash,Food Organics,0.7869795560836792
+Miscellaneous Trash\Miscellaneous Trash_441.jpg,Miscellaneous Trash,Textile Trash,0.6654703617095947
+Miscellaneous Trash\Miscellaneous Trash_447.jpg,Miscellaneous Trash,Vegetation,0.43216684460639954
+Miscellaneous Trash\Miscellaneous Trash_456.jpg,Miscellaneous Trash,Vegetation,0.40951642394065857
+Miscellaneous Trash\Miscellaneous Trash_458.jpg,Miscellaneous Trash,Food Organics,0.4658690094947815
+Miscellaneous Trash\Miscellaneous Trash_464.jpg,Miscellaneous Trash,Vegetation,0.5369353890419006
+Miscellaneous Trash\Miscellaneous Trash_48.jpg,Miscellaneous Trash,Metal,0.28659677505493164
+Miscellaneous Trash\Miscellaneous Trash_483.jpg,Miscellaneous Trash,Textile Trash,0.26519352197647095
+Miscellaneous Trash\Miscellaneous Trash_486.jpg,Miscellaneous Trash,Plastic,0.289438933134079
+Miscellaneous Trash\Miscellaneous Trash_60.jpg,Miscellaneous Trash,Miscellaneous Trash,0.24344776570796967
+Miscellaneous Trash\Miscellaneous Trash_61.jpg,Miscellaneous Trash,Textile Trash,0.3823622763156891
+Miscellaneous Trash\Miscellaneous Trash_65.jpg,Miscellaneous Trash,Textile Trash,0.813930094242096
+Miscellaneous Trash\Miscellaneous Trash_76.jpg,Miscellaneous Trash,Miscellaneous Trash,0.2908121645450592
+Miscellaneous Trash\Miscellaneous Trash_77.jpg,Miscellaneous Trash,Textile Trash,0.24711723625659943
+Miscellaneous Trash\Miscellaneous Trash_79.jpg,Miscellaneous Trash,Miscellaneous Trash,0.3668842017650604
+Miscellaneous Trash\Miscellaneous Trash_83.jpg,Miscellaneous Trash,Miscellaneous Trash,0.3602719306945801
+Miscellaneous Trash\Miscellaneous Trash_89.jpg,Miscellaneous Trash,Textile Trash,0.19665305316448212
+Paper\Paper_12.jpg,Paper,Cardboard,0.6558678150177002
+Paper\Paper_128.jpg,Paper,Cardboard,0.5144605040550232
+Paper\Paper_132.jpg,Paper,Glass,0.6872835755348206
+Paper\Paper_143.jpg,Paper,Cardboard,0.5936864018440247
+Paper\Paper_17.jpg,Paper,Textile Trash,0.37493619322776794
+Paper\Paper_175.jpg,Paper,Cardboard,0.5379657745361328
+Paper\Paper_179.jpg,Paper,Paper,0.8320263624191284
+Paper\Paper_183.jpg,Paper,Cardboard,0.49515822529792786
+Paper\Paper_190.jpg,Paper,Cardboard,0.36560574173927307
+Paper\Paper_194.jpg,Paper,Cardboard,0.4873294234275818
+Paper\Paper_203.jpg,Paper,Cardboard,0.6717034578323364
+Paper\Paper_209.jpg,Paper,Cardboard,0.7586050033569336
+Paper\Paper_215.jpg,Paper,Paper,0.62860506772995
+Paper\Paper_230.jpg,Paper,Metal,0.4522480368614197
+Paper\Paper_237.jpg,Paper,Paper,0.711291491985321
+Paper\Paper_243.jpg,Paper,Paper,0.5831722617149353
+Paper\Paper_245.jpg,Paper,Paper,0.4881506860256195
+Paper\Paper_248.jpg,Paper,Paper,0.6250343918800354
+Paper\Paper_249.jpg,Paper,Paper,0.565380871295929
+Paper\Paper_252.jpg,Paper,Miscellaneous Trash,0.25789573788642883
+Paper\Paper_267.jpg,Paper,Textile Trash,0.45165586471557617
+Paper\Paper_271.jpg,Paper,Textile Trash,0.280754953622818
+Paper\Paper_273.jpg,Paper,Textile Trash,0.3140854239463806
+Paper\Paper_316.jpg,Paper,Paper,0.6086337566375732
+Paper\Paper_318.jpg,Paper,Paper,0.5799952745437622
+Paper\Paper_319.jpg,Paper,Paper,0.7467591762542725
+Paper\Paper_329.jpg,Paper,Metal,0.4182821810245514
+Paper\Paper_333.jpg,Paper,Paper,0.38401439785957336
+Paper\Paper_338.jpg,Paper,Paper,0.5155171155929565
+Paper\Paper_342.jpg,Paper,Paper,0.7036532759666443
+Paper\Paper_345.jpg,Paper,Textile Trash,0.5808854103088379
+Paper\Paper_353.jpg,Paper,Paper,0.47156402468681335
+Paper\Paper_36.jpg,Paper,Textile Trash,0.4474354684352875
+Paper\Paper_360.jpg,Paper,Plastic,0.2699204385280609
+Paper\Paper_362.jpg,Paper,Glass,0.4172326624393463
+Paper\Paper_367.jpg,Paper,Plastic,0.4096786081790924
+Paper\Paper_368.jpg,Paper,Metal,0.24116525053977966
+Paper\Paper_374.jpg,Paper,Miscellaneous Trash,0.5690526962280273
+Paper\Paper_376.jpg,Paper,Plastic,0.3533013164997101
+Paper\Paper_383.jpg,Paper,Plastic,0.2680152654647827
+Paper\Paper_387.jpg,Paper,Food Organics,0.29719945788383484
+Paper\Paper_389.jpg,Paper,Food Organics,0.33604124188423157
+Paper\Paper_390.jpg,Paper,Paper,0.57146155834198
+Paper\Paper_391.jpg,Paper,Food Organics,0.6668062210083008
+Paper\Paper_392.jpg,Paper,Cardboard,0.5400826334953308
+Paper\Paper_393.jpg,Paper,Paper,0.7103947997093201
+Paper\Paper_396.jpg,Paper,Plastic,0.3535224497318268
+Paper\Paper_405.jpg,Paper,Paper,0.2998270094394684
+Paper\Paper_407.jpg,Paper,Paper,0.517164945602417
+Paper\Paper_409.jpg,Paper,Cardboard,0.4367429316043854
+Paper\Paper_412.jpg,Paper,Plastic,0.43437957763671875
+Paper\Paper_413.jpg,Paper,Food Organics,0.5767501592636108
+Paper\Paper_421.jpg,Paper,Cardboard,0.5013708472251892
+Paper\Paper_433.jpg,Paper,Plastic,0.5334450006484985
+Paper\Paper_447.jpg,Paper,Paper,0.4717912971973419
+Paper\Paper_469.jpg,Paper,Paper,0.3354071378707886
+Paper\Paper_470.jpg,Paper,Paper,0.6204168796539307
+Paper\Paper_471.jpg,Paper,Paper,0.45893973112106323
+Paper\Paper_475.jpg,Paper,Paper,0.3708515763282776
+Paper\Paper_476.jpg,Paper,Paper,0.6400002241134644
+Paper\Paper_477.jpg,Paper,Paper,0.4186250567436218
+Paper\Paper_480.jpg,Paper,Textile Trash,0.3838005065917969
+Paper\Paper_492.jpg,Paper,Paper,0.363429456949234
+Paper\Paper_494.jpg,Paper,Paper,0.4450630843639374
+Paper\Paper_51.jpg,Paper,Metal,0.2519491910934448
+Paper\Paper_66.jpg,Paper,Paper,0.6591880321502686
+Paper\Paper_70.jpg,Paper,Paper,0.7226805090904236
+Paper\Paper_75.jpg,Paper,Paper,0.6246497631072998
+Paper\Paper_77.jpg,Paper,Paper,0.6630368232727051
+Paper\Paper_80.jpg,Paper,Paper,0.302691787481308
+Paper\Paper_84.jpg,Paper,Cardboard,0.8330743312835693
+Paper\Paper_85.jpg,Paper,Glass,0.3371436893939972
+Paper\Paper_91.jpg,Paper,Glass,0.6248843669891357
+Paper\Paper_97.jpg,Paper,Paper,0.337292343378067
+Paper\Paper_99.jpg,Paper,Cardboard,0.222129225730896
+Plastic\Plastic_101.jpg,Plastic,Plastic,0.4726652204990387
+Plastic\Plastic_107.jpg,Plastic,Textile Trash,0.6548759937286377
+Plastic\Plastic_111.jpg,Plastic,Textile Trash,0.5820927023887634
+Plastic\Plastic_117.jpg,Plastic,Paper,0.2830903232097626
+Plastic\Plastic_137.jpg,Plastic,Plastic,0.19705450534820557
+Plastic\Plastic_15.jpg,Plastic,Plastic,0.3214470148086548
+Plastic\Plastic_157.jpg,Plastic,Plastic,0.4602850079536438
+Plastic\Plastic_176.jpg,Plastic,Textile Trash,0.543057918548584
+Plastic\Plastic_178.jpg,Plastic,Textile Trash,0.695530354976654
+Plastic\Plastic_179.jpg,Plastic,Plastic,0.4576147794723511
+Plastic\Plastic_18.jpg,Plastic,Plastic,0.39940714836120605
+Plastic\Plastic_190.jpg,Plastic,Plastic,0.5049570202827454
+Plastic\Plastic_203.jpg,Plastic,Plastic,0.3745124936103821
+Plastic\Plastic_209.jpg,Plastic,Miscellaneous Trash,0.3274427056312561
+Plastic\Plastic_214.jpg,Plastic,Cardboard,0.2840974032878876
+Plastic\Plastic_223.jpg,Plastic,Plastic,0.2953397333621979
+Plastic\Plastic_225.jpg,Plastic,Plastic,0.4024014472961426
+Plastic\Plastic_23.jpg,Plastic,Food Organics,0.6170490384101868
+Plastic\Plastic_230.jpg,Plastic,Plastic,0.38123422861099243
+Plastic\Plastic_232.jpg,Plastic,Textile Trash,0.22661077976226807
+Plastic\Plastic_236.jpg,Plastic,Textile Trash,0.3136753737926483
+Plastic\Plastic_243.jpg,Plastic,Miscellaneous Trash,0.7342209219932556
+Plastic\Plastic_250.jpg,Plastic,Plastic,0.44081106781959534
+Plastic\Plastic_253.jpg,Plastic,Plastic,0.3328726589679718
+Plastic\Plastic_265.jpg,Plastic,Miscellaneous Trash,0.4874848425388336
+Plastic\Plastic_267.jpg,Plastic,Paper,0.5462687015533447
+Plastic\Plastic_272.jpg,Plastic,Miscellaneous Trash,0.39234182238578796
+Plastic\Plastic_289.jpg,Plastic,Miscellaneous Trash,0.3410579562187195
+Plastic\Plastic_290.jpg,Plastic,Plastic,0.3116983473300934
+Plastic\Plastic_301.jpg,Plastic,Plastic,0.5436303019523621
+Plastic\Plastic_305.jpg,Plastic,Plastic,0.3040790557861328
+Plastic\Plastic_308.jpg,Plastic,Plastic,0.24320140480995178
+Plastic\Plastic_309.jpg,Plastic,Cardboard,0.29841428995132446
+Plastic\Plastic_314.jpg,Plastic,Cardboard,0.22349300980567932
+Plastic\Plastic_316.jpg,Plastic,Metal,0.5682418942451477
+Plastic\Plastic_320.jpg,Plastic,Food Organics,0.39951926469802856
+Plastic\Plastic_340.jpg,Plastic,Miscellaneous Trash,0.2158796638250351
+Plastic\Plastic_346.jpg,Plastic,Plastic,0.3015015423297882
+Plastic\Plastic_347.jpg,Plastic,Plastic,0.3811121881008148
+Plastic\Plastic_37.jpg,Plastic,Plastic,0.5268785953521729
+Plastic\Plastic_371.jpg,Plastic,Plastic,0.48058047890663147
+Plastic\Plastic_375.jpg,Plastic,Plastic,0.33265843987464905
+Plastic\Plastic_380.jpg,Plastic,Plastic,0.38761696219444275
+Plastic\Plastic_384.jpg,Plastic,Plastic,0.20736373960971832
+Plastic\Plastic_393.jpg,Plastic,Plastic,0.5033870935440063
+Plastic\Plastic_401.jpg,Plastic,Food Organics,0.36451423168182373
+Plastic\Plastic_405.jpg,Plastic,Food Organics,0.4115409553050995
+Plastic\Plastic_406.jpg,Plastic,Plastic,0.2885332405567169
+Plastic\Plastic_409.jpg,Plastic,Cardboard,0.5904613137245178
+Plastic\Plastic_414.jpg,Plastic,Cardboard,0.263869047164917
+Plastic\Plastic_417.jpg,Plastic,Cardboard,0.5160449743270874
+Plastic\Plastic_421.jpg,Plastic,Plastic,0.2734292149543762
+Plastic\Plastic_426.jpg,Plastic,Plastic,0.268989235162735
+Plastic\Plastic_427.jpg,Plastic,Plastic,0.28645846247673035
+Plastic\Plastic_434.jpg,Plastic,Food Organics,0.5084527134895325
+Plastic\Plastic_435.jpg,Plastic,Plastic,0.7002154588699341
+Plastic\Plastic_439.jpg,Plastic,Textile Trash,0.19654910266399384
+Plastic\Plastic_442.jpg,Plastic,Plastic,0.31813016533851624
+Plastic\Plastic_443.jpg,Plastic,Paper,0.23545873165130615
+Plastic\Plastic_444.jpg,Plastic,Plastic,0.2858651578426361
+Plastic\Plastic_449.jpg,Plastic,Textile Trash,0.3335251808166504
+Plastic\Plastic_451.jpg,Plastic,Miscellaneous Trash,0.24614694714546204
+Plastic\Plastic_457.jpg,Plastic,Plastic,0.3945973217487335
+Plastic\Plastic_471.jpg,Plastic,Plastic,0.2886901795864105
+Plastic\Plastic_476.jpg,Plastic,Metal,0.2415040135383606
+Plastic\Plastic_48.jpg,Plastic,Plastic,0.49434518814086914
+Plastic\Plastic_489.jpg,Plastic,Plastic,0.37760162353515625
+Plastic\Plastic_492.jpg,Plastic,Plastic,0.33443865180015564
+Plastic\Plastic_496.jpg,Plastic,Miscellaneous Trash,0.22544525563716888
+Plastic\Plastic_510.jpg,Plastic,Plastic,0.1888047754764557
+Plastic\Plastic_521.jpg,Plastic,Vegetation,0.24182958900928497
+Plastic\Plastic_526.jpg,Plastic,Miscellaneous Trash,0.2523926794528961
+Plastic\Plastic_541.jpg,Plastic,Plastic,0.3464268743991852
+Plastic\Plastic_550.jpg,Plastic,Plastic,0.3067898452281952
+Plastic\Plastic_558.jpg,Plastic,Food Organics,0.2885505259037018
+Plastic\Plastic_559.jpg,Plastic,Plastic,0.2437998354434967
+Plastic\Plastic_564.jpg,Plastic,Cardboard,0.3873872756958008
+Plastic\Plastic_566.jpg,Plastic,Plastic,0.429345965385437
+Plastic\Plastic_57.jpg,Plastic,Plastic,0.3768443167209625
+Plastic\Plastic_575.jpg,Plastic,Plastic,0.5108862519264221
+Plastic\Plastic_577.jpg,Plastic,Plastic,0.45523396134376526
+Plastic\Plastic_593.jpg,Plastic,Food Organics,0.4813152253627777
+Plastic\Plastic_594.jpg,Plastic,Plastic,0.4637982249259949
+Plastic\Plastic_595.jpg,Plastic,Plastic,0.4339344799518585
+Plastic\Plastic_600.jpg,Plastic,Cardboard,0.3339320123195648
+Plastic\Plastic_607.jpg,Plastic,Plastic,0.45434436202049255
+Plastic\Plastic_615.jpg,Plastic,Plastic,0.4871554374694824
+Plastic\Plastic_621.jpg,Plastic,Plastic,0.39270666241645813
+Plastic\Plastic_622.jpg,Plastic,Plastic,0.40371039509773254
+Plastic\Plastic_623.jpg,Plastic,Food Organics,0.518858015537262
+Plastic\Plastic_625.jpg,Plastic,Food Organics,0.5004593133926392
+Plastic\Plastic_629.jpg,Plastic,Plastic,0.4970829486846924
+Plastic\Plastic_630.jpg,Plastic,Food Organics,0.5011897683143616
+Plastic\Plastic_636.jpg,Plastic,Food Organics,0.408291220664978
+Plastic\Plastic_642.jpg,Plastic,Plastic,0.39447593688964844
+Plastic\Plastic_65.jpg,Plastic,Food Organics,0.49622538685798645
+Plastic\Plastic_666.jpg,Plastic,Plastic,0.4044351577758789
+Plastic\Plastic_671.jpg,Plastic,Food Organics,0.535661518573761
+Plastic\Plastic_677.jpg,Plastic,Food Organics,0.4591265320777893
+Plastic\Plastic_69.jpg,Plastic,Cardboard,0.2879122495651245
+Plastic\Plastic_694.jpg,Plastic,Food Organics,0.5700718760490417
+Plastic\Plastic_699.jpg,Plastic,Food Organics,0.4425606429576874
+Plastic\Plastic_701.jpg,Plastic,Plastic,0.48380517959594727
+Plastic\Plastic_703.jpg,Plastic,Plastic,0.39323583245277405
+Plastic\Plastic_704.jpg,Plastic,Food Organics,0.40284743905067444
+Plastic\Plastic_717.jpg,Plastic,Plastic,0.3858945667743683
+Plastic\Plastic_720.jpg,Plastic,Plastic,0.30801308155059814
+Plastic\Plastic_730.jpg,Plastic,Food Organics,0.5809943675994873
+Plastic\Plastic_734.jpg,Plastic,Plastic,0.28880810737609863
+Plastic\Plastic_785.jpg,Plastic,Glass,0.29513341188430786
+Plastic\Plastic_79.jpg,Plastic,Food Organics,0.5554968118667603
+Plastic\Plastic_793.jpg,Plastic,Glass,0.2749301791191101
+Plastic\Plastic_805.jpg,Plastic,Plastic,0.39713403582572937
+Plastic\Plastic_821.jpg,Plastic,Miscellaneous Trash,0.3567178547382355
+Plastic\Plastic_824.jpg,Plastic,Plastic,0.3167431652545929
+Plastic\Plastic_826.jpg,Plastic,Plastic,0.33090150356292725
+Plastic\Plastic_831.jpg,Plastic,Plastic,0.359953910112381
+Plastic\Plastic_851.jpg,Plastic,Plastic,0.488963782787323
+Plastic\Plastic_854.jpg,Plastic,Miscellaneous Trash,0.4211193323135376
+Plastic\Plastic_856.jpg,Plastic,Food Organics,0.590298056602478
+Plastic\Plastic_870.jpg,Plastic,Miscellaneous Trash,0.29307931661605835
+Plastic\Plastic_871.jpg,Plastic,Miscellaneous Trash,0.2731810510158539
+Plastic\Plastic_879.jpg,Plastic,Plastic,0.47289592027664185
+Plastic\Plastic_881.jpg,Plastic,Plastic,0.4895295798778534
+Plastic\Plastic_890.jpg,Plastic,Plastic,0.4455512464046478
+Plastic\Plastic_892.jpg,Plastic,Plastic,0.3738146126270294
+Plastic\Plastic_896.jpg,Plastic,Miscellaneous Trash,0.30037721991539
+Plastic\Plastic_90.jpg,Plastic,Plastic,0.5085136294364929
+Plastic\Plastic_905.jpg,Plastic,Plastic,0.3477492332458496
+Plastic\Plastic_910.jpg,Plastic,Plastic,0.33254799246788025
+Plastic\Plastic_919.jpg,Plastic,Glass,0.44644585251808167
+Plastic\Plastic_94.jpg,Plastic,Miscellaneous Trash,0.38761159777641296
+Textile Trash\Textile Trash_1.jpg,Textile Trash,Textile Trash,0.413820743560791
+Textile Trash\Textile Trash_100.jpg,Textile Trash,Miscellaneous Trash,0.3545522391796112
+Textile Trash\Textile Trash_103.jpg,Textile Trash,Vegetation,0.5968713760375977
+Textile Trash\Textile Trash_107.jpg,Textile Trash,Miscellaneous Trash,0.6368533968925476
+Textile Trash\Textile Trash_109.jpg,Textile Trash,Textile Trash,0.5616627931594849
+Textile Trash\Textile Trash_123.jpg,Textile Trash,Vegetation,0.8853277564048767
+Textile Trash\Textile Trash_127.jpg,Textile Trash,Textile Trash,0.5534351468086243
+Textile Trash\Textile Trash_13.jpg,Textile Trash,Textile Trash,0.5593911409378052
+Textile Trash\Textile Trash_139.jpg,Textile Trash,Textile Trash,0.8079442977905273
+Textile Trash\Textile Trash_141.jpg,Textile Trash,Textile Trash,0.8126662969589233
+Textile Trash\Textile Trash_148.jpg,Textile Trash,Textile Trash,0.6293271780014038
+Textile Trash\Textile Trash_153.jpg,Textile Trash,Metal,0.9402651190757751
+Textile Trash\Textile Trash_16.jpg,Textile Trash,Textile Trash,0.519669234752655
+Textile Trash\Textile Trash_166.jpg,Textile Trash,Textile Trash,0.560451090335846
+Textile Trash\Textile Trash_168.jpg,Textile Trash,Plastic,0.34088051319122314
+Textile Trash\Textile Trash_178.jpg,Textile Trash,Textile Trash,0.6193707585334778
+Textile Trash\Textile Trash_186.jpg,Textile Trash,Textile Trash,0.4934682548046112
+Textile Trash\Textile Trash_187.jpg,Textile Trash,Textile Trash,0.6311898827552795
+Textile Trash\Textile Trash_20.jpg,Textile Trash,Plastic,0.41440778970718384
+Textile Trash\Textile Trash_200.jpg,Textile Trash,Textile Trash,0.35581105947494507
+Textile Trash\Textile Trash_208.jpg,Textile Trash,Miscellaneous Trash,0.5033046007156372
+Textile Trash\Textile Trash_212.jpg,Textile Trash,Textile Trash,0.35360637307167053
+Textile Trash\Textile Trash_219.jpg,Textile Trash,Textile Trash,0.5477586984634399
+Textile Trash\Textile Trash_22.jpg,Textile Trash,Plastic,0.3981004059314728
+Textile Trash\Textile Trash_221.jpg,Textile Trash,Miscellaneous Trash,0.5365864038467407
+Textile Trash\Textile Trash_224.jpg,Textile Trash,Plastic,0.29108673334121704
+Textile Trash\Textile Trash_234.jpg,Textile Trash,Textile Trash,0.4349825382232666
+Textile Trash\Textile Trash_242.jpg,Textile Trash,Plastic,0.32622629404067993
+Textile Trash\Textile Trash_256.jpg,Textile Trash,Miscellaneous Trash,0.30394884943962097
+Textile Trash\Textile Trash_258.jpg,Textile Trash,Miscellaneous Trash,0.2980220317840576
+Textile Trash\Textile Trash_26.jpg,Textile Trash,Plastic,0.22736820578575134
+Textile Trash\Textile Trash_261.jpg,Textile Trash,Miscellaneous Trash,0.33385276794433594
+Textile Trash\Textile Trash_263.jpg,Textile Trash,Textile Trash,0.5151894688606262
+Textile Trash\Textile Trash_265.jpg,Textile Trash,Textile Trash,0.3787344992160797
+Textile Trash\Textile Trash_282.jpg,Textile Trash,Miscellaneous Trash,0.34063705801963806
+Textile Trash\Textile Trash_288.jpg,Textile Trash,Textile Trash,0.37035369873046875
+Textile Trash\Textile Trash_295.jpg,Textile Trash,Textile Trash,0.571914553642273
+Textile Trash\Textile Trash_304.jpg,Textile Trash,Food Organics,0.3117557764053345
+Textile Trash\Textile Trash_42.jpg,Textile Trash,Metal,0.23864319920539856
+Textile Trash\Textile Trash_44.jpg,Textile Trash,Plastic,0.30568063259124756
+Textile Trash\Textile Trash_54.jpg,Textile Trash,Plastic,0.29509371519088745
+Textile Trash\Textile Trash_59.jpg,Textile Trash,Textile Trash,0.6673696637153625
+Textile Trash\Textile Trash_65.jpg,Textile Trash,Miscellaneous Trash,0.17009961605072021
+Textile Trash\Textile Trash_71.jpg,Textile Trash,Plastic,0.2443424016237259
+Textile Trash\Textile Trash_72.jpg,Textile Trash,Paper,0.26148298382759094
+Textile Trash\Textile Trash_75.jpg,Textile Trash,Food Organics,0.3142246901988983
+Textile Trash\Textile Trash_94.jpg,Textile Trash,Miscellaneous Trash,0.35228458046913147
+Textile Trash\Textile Trash_98.jpg,Textile Trash,Textile Trash,0.6796823143959045
+Vegetation\Vegetation_103.jpg,Vegetation,Vegetation,0.8850259780883789
+Vegetation\Vegetation_104.jpg,Vegetation,Vegetation,0.9350300431251526
+Vegetation\Vegetation_118.jpg,Vegetation,Vegetation,0.5819975733757019
+Vegetation\Vegetation_126.jpg,Vegetation,Vegetation,0.6989450454711914
+Vegetation\Vegetation_132.jpg,Vegetation,Food Organics,0.6956571936607361
+Vegetation\Vegetation_136.jpg,Vegetation,Vegetation,0.5212738513946533
+Vegetation\Vegetation_147.jpg,Vegetation,Vegetation,0.8586822748184204
+Vegetation\Vegetation_150.jpg,Vegetation,Vegetation,0.8978068232536316
+Vegetation\Vegetation_165.jpg,Vegetation,Food Organics,0.7432395815849304
+Vegetation\Vegetation_166.jpg,Vegetation,Food Organics,0.6492422819137573
+Vegetation\Vegetation_197.jpg,Vegetation,Vegetation,0.7124953269958496
+Vegetation\Vegetation_2.jpg,Vegetation,Vegetation,0.9583106637001038
+Vegetation\Vegetation_213.jpg,Vegetation,Vegetation,0.9190570712089539
+Vegetation\Vegetation_218.jpg,Vegetation,Food Organics,0.5508207678794861
+Vegetation\Vegetation_223.jpg,Vegetation,Vegetation,0.8643290400505066
+Vegetation\Vegetation_228.jpg,Vegetation,Vegetation,0.9443413615226746
+Vegetation\Vegetation_230.jpg,Vegetation,Vegetation,0.9765526652336121
+Vegetation\Vegetation_235.jpg,Vegetation,Vegetation,0.472764790058136
+Vegetation\Vegetation_248.jpg,Vegetation,Food Organics,0.6502960324287415
+Vegetation\Vegetation_256.jpg,Vegetation,Miscellaneous Trash,0.35054853558540344
+Vegetation\Vegetation_265.jpg,Vegetation,Vegetation,0.5024798512458801
+Vegetation\Vegetation_266.jpg,Vegetation,Vegetation,0.9131556153297424
+Vegetation\Vegetation_272.jpg,Vegetation,Vegetation,0.7638828754425049
+Vegetation\Vegetation_277.jpg,Vegetation,Vegetation,0.596774160861969
+Vegetation\Vegetation_292.jpg,Vegetation,Vegetation,0.8189455270767212
+Vegetation\Vegetation_300.jpg,Vegetation,Vegetation,0.8078933358192444
+Vegetation\Vegetation_302.jpg,Vegetation,Vegetation,0.838632345199585
+Vegetation\Vegetation_308.jpg,Vegetation,Vegetation,0.6048969030380249
+Vegetation\Vegetation_311.jpg,Vegetation,Food Organics,0.5510948896408081
+Vegetation\Vegetation_315.jpg,Vegetation,Vegetation,0.5404802560806274
+Vegetation\Vegetation_316.jpg,Vegetation,Vegetation,0.6810798048973083
+Vegetation\Vegetation_32.jpg,Vegetation,Vegetation,0.8252385258674622
+Vegetation\Vegetation_320.jpg,Vegetation,Food Organics,0.9718665480613708
+Vegetation\Vegetation_323.jpg,Vegetation,Vegetation,0.8772616386413574
+Vegetation\Vegetation_326.jpg,Vegetation,Vegetation,0.9320090413093567
+Vegetation\Vegetation_329.jpg,Vegetation,Vegetation,0.9787207841873169
+Vegetation\Vegetation_34.jpg,Vegetation,Vegetation,0.7857257723808289
+Vegetation\Vegetation_346.jpg,Vegetation,Vegetation,0.941218376159668
+Vegetation\Vegetation_350.jpg,Vegetation,Vegetation,0.6505067348480225
+Vegetation\Vegetation_359.jpg,Vegetation,Food Organics,0.8048543334007263
+Vegetation\Vegetation_361.jpg,Vegetation,Food Organics,0.48006749153137207
+Vegetation\Vegetation_364.jpg,Vegetation,Vegetation,0.5927219390869141
+Vegetation\Vegetation_372.jpg,Vegetation,Vegetation,0.6988760232925415
+Vegetation\Vegetation_373.jpg,Vegetation,Vegetation,0.9367175102233887
+Vegetation\Vegetation_378.jpg,Vegetation,Vegetation,0.791878342628479
+Vegetation\Vegetation_4.jpg,Vegetation,Vegetation,0.88335782289505
+Vegetation\Vegetation_40.jpg,Vegetation,Vegetation,0.3784726560115814
+Vegetation\Vegetation_401.jpg,Vegetation,Vegetation,0.916394054889679
+Vegetation\Vegetation_403.jpg,Vegetation,Vegetation,0.6829311847686768
+Vegetation\Vegetation_406.jpg,Vegetation,Vegetation,0.8117960095405579
+Vegetation\Vegetation_407.jpg,Vegetation,Vegetation,0.7750442624092102
+Vegetation\Vegetation_420.jpg,Vegetation,Vegetation,0.8296824097633362
+Vegetation\Vegetation_421.jpg,Vegetation,Vegetation,0.8251797556877136
+Vegetation\Vegetation_45.jpg,Vegetation,Vegetation,0.8447887897491455
+Vegetation\Vegetation_47.jpg,Vegetation,Vegetation,0.9354504346847534
+Vegetation\Vegetation_51.jpg,Vegetation,Food Organics,0.8758224248886108
+Vegetation\Vegetation_52.jpg,Vegetation,Food Organics,0.9063922762870789
+Vegetation\Vegetation_55.jpg,Vegetation,Vegetation,0.7676783800125122
+Vegetation\Vegetation_66.jpg,Vegetation,Food Organics,0.5921865105628967
+Vegetation\Vegetation_7.jpg,Vegetation,Vegetation,0.8817763328552246
+Vegetation\Vegetation_79.jpg,Vegetation,Vegetation,0.6674659252166748
+Vegetation\Vegetation_83.jpg,Vegetation,Food Organics,0.4688698649406433
+Vegetation\Vegetation_88.jpg,Vegetation,Vegetation,0.5283587574958801
+Vegetation\Vegetation_95.jpg,Vegetation,Vegetation,0.9269940257072449
+Vegetation\Vegetation_97.jpg,Vegetation,Vegetation,0.9564955830574036

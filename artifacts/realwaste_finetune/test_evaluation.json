@@ -1,0 +1,62 @@
+[
+  {
+    "model": "cnn",
+    "checkpoint": "artifacts\\realwaste_finetune\\20261130_153947_730319\\cnn_finetuned_best.pt",
+    "test_images": 705,
+    "test_accuracy": 0.5290780141843971,
+    "test_macro_f1": 0.5294533543537377,
+    "validation_macro_f1": 0.5399483461325748,
+    "per_class_f1": {
+      "Cardboard": 0.6438356164383562,
+      "Food Organics": 0.5803108808290155,
+      "Glass": 0.6386554621848739,
+      "Metal": 0.422360248447205,
+      "Miscellaneous Trash": 0.2709677419354839,
+      "Paper": 0.5409836065573771,
+      "Plastic": 0.5546875,
+      "Textile Trash": 0.35772357723577236,
+      "Vegetation": 0.7555555555555555
+    },
+    "predictions": "artifacts\\realwaste_finetune\\cnn_finetuned_test_predictions.csv"
+  },
+  {
+    "model": "resnet18",
+    "checkpoint": "artifacts\\realwaste_comparison\\20261130_105117_601940\\resnet18_best.pt",
+    "test_images": 705,
+    "test_accuracy": 0.8085106382978723,
+    "test_macro_f1": 0.8121433157773943,
+    "validation_macro_f1": 0.7778013272492648,
+    "per_class_f1": {
+      "Cardboard": 0.78125,
+      "Food Organics": 0.9016393442622951,
+      "Glass": 0.7906976744186046,
+      "Metal": 0.8244897959183674,
+      "Miscellaneous Trash": 0.6666666666666666,
+      "Paper": 0.8516129032258064,
+      "Plastic": 0.7786885245901639,
+      "Textile Trash": 0.7787610619469026,
+      "Vegetation": 0.9354838709677419
+    },
+    "predictions": "artifacts\\realwaste_finetune\\resnet18_baseline_test_predictions.csv"
+  },
+  {
+    "model": "mobilenet_v2",
+    "checkpoint": "artifacts\\realwaste_finetune\\20261130_133434_993392\\mobilenet_v2_finetuned_best.pt",
+    "test_images": 705,
+    "test_accuracy": 0.8638297872340426,
+    "test_macro_f1": 0.8704222682430358,
+    "validation_macro_f1": 0.8503357133473515,
+    "per_class_f1": {
+      "Cardboard": 0.8767123287671232,
+      "Food Organics": 0.896,
+      "Glass": 0.8270676691729323,
+      "Metal": 0.8938053097345132,
+      "Miscellaneous Trash": 0.7625,
+      "Paper": 0.9251700680272109,
+      "Plastic": 0.8142292490118577,
+      "Textile Trash": 0.9263157894736842,
+      "Vegetation": 0.912
+    },
+    "predictions": "artifacts\\realwaste_finetune\\mobilenet_v2_finetuned_test_predictions.csv"
+  }
+]
